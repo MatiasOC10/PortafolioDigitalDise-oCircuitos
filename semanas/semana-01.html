@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semana 1 · Diseño de Circuitos</title><meta name="description" content="Semana 1 del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="../index.html">Inicio</a><a href="semana-01.html">Semanas</a><a href="../cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="s1">
+<span class="tag">Semana 1</span>
+<h2>Sistemas numéricos, códigos y compuertas lógicas</h2>
+<p class="lead">Un computador representa toda la información con dos estados eléctricos (bajo = 0, alto = 1). Para leer y escribir esos patrones cómodamente usamos varias bases y códigos.</p>
+<h3>1.1 Sistemas de numeración</h3>
+<table>
+<tr><th>Sistema</th><th>Base</th><th>Dígitos</th><th class="l">Uso típico</th></tr>
+<tr><td>Binario</td><td>2</td><td>0, 1</td><td class="l">Lo que realmente maneja el hardware</td></tr>
+<tr><td>Octal</td><td>8</td><td>0–7</td><td class="l">Agrupa 3 bits</td></tr>
+<tr><td>Decimal</td><td>10</td><td>0–9</td><td class="l">Uso humano</td></tr>
+<tr><td>Hexadecimal</td><td>16</td><td>0–9, A–F</td><td class="l">Agrupa 4 bits (direcciones, colores, ASCII)</td></tr>
+</table>
+<ul>
+<li><b>Decimal → base b:</b> divisiones sucesivas entre b. Los residuos, leídos de abajo hacia arriba, forman el número. Para la parte fraccionaria se multiplica sucesivamente por b.</li>
+<li><b>Base b → decimal:</b> suma de cada dígito por su peso b<sup>i</sup>.</li>
+<li><b>Binario ↔ octal/hex:</b> se agrupan bits de 3 en 3 (octal) o de 4 en 4 (hex) desde el punto binario.</li>
+</ul>
+<div class="solved">
+<div class="ttl">Ejemplo resuelto 1 · Convertir 157₁₀ a binario, octal y hexadecimal</div>
+<div class="grid2">
+<table>
+<tr><th>División</th><th>Cociente</th><th>Residuo</th></tr>
+<tr><td>157 ÷ 2</td><td>78</td><td>1</td></tr>
+<tr><td>78 ÷ 2</td><td>39</td><td>0</td></tr>
+<tr><td>39 ÷ 2</td><td>19</td><td>1</td></tr>
+<tr><td>19 ÷ 2</td><td>9</td><td>1</td></tr>
+<tr><td>9 ÷ 2</td><td>4</td><td>1</td></tr>
+<tr><td>4 ÷ 2</td><td>2</td><td>0</td></tr>
+<tr><td>2 ÷ 2</td><td>1</td><td>0</td></tr>
+<tr><td>1 ÷ 2</td><td>0</td><td>1</td></tr>
+</table>
+<div>
+<p>Leyendo los residuos de abajo hacia arriba:</p>
+<p class="eq">157₁₀ = 1001 1101₂</p>
+<p><b>Octal</b> (grupos de 3): <span class="mono">010 011 101</span> → <b>235₈</b></p>
+<p><b>Hexadecimal</b> (grupos de 4): <span class="mono">1001 1101</span> → <b>9D₁₆</b></p>
+<p><b>Comprobación:</b> 128 + 16 + 8 + 4 + 1 = 157 <span class="chk">✓</span></p>
+<p><b>Con fracción:</b> 101101.101₂ = 32 + 8 + 4 + 1 + 0.5 + 0.125 = <b>45.625₁₀</b></p>
+</div>
+</div>
+</div>
+<h3>1.2 Aritmética binaria y complemento a dos</h3>
+<p>Reglas de la suma: 0+0 = 0, 0+1 = 1, 1+1 = 0 con acarreo 1, y 1+1+1 = 1 con acarreo 1.</p>
+<p><b>Complemento a dos (C2)</b> de un número de <i>n</i> bits: se invierten todos los bits (complemento a uno) y se suma 1. En C2 el bit más significativo es el signo, y con 8 bits el rango va de −128 a +127. La ventaja es que <b>restar se reduce a sumar</b>: A − B = A + C2(B).</p>
+<div class="solved">
+<div class="ttl">Ejemplo resuelto 2 · 60 − 45 con complemento a dos (8 bits)</div>
+<table>
+<tr><th class="l">Paso</th><th>Valor</th></tr>
+<tr><td class="l">+45</td><td class="mono">0010 1101</td></tr>
+<tr><td class="l">Complemento a uno (invertir)</td><td class="mono">1101 0010</td></tr>
+<tr><td class="l">+1 → C2(45) = −45</td><td class="mono">1101 0011</td></tr>
+<tr><td class="l">+60</td><td class="mono">0011 1100</td></tr>
+<tr><td class="l">60 + (−45)</td><td class="mono">1 0000 1111</td></tr>
+<tr class="hl"><td class="l">Se descarta el acarreo final</td><td class="mono"><b>0000 1111 = 15</b> <span class="chk">✓</span></td></tr>
+</table>
+<div class="box warn"><b>Desbordamiento (overflow)</b>
+    Ocurre cuando se suman dos números del mismo signo y el resultado sale con el signo contrario. Ejemplo: 100 + 50 → <span class="mono">0110 0100 + 0011 0010 = 1001 0110</span>, que en C2 se lee como negativo. 150 no cabe en el rango de 8 bits con signo.</div>
+</div>
+<h3>1.3 Códigos binarios</h3>
+<table>
+<tr><th>Código</th><th class="l">Idea</th><th class="l">Ejemplo</th></tr>
+<tr><td>BCD 8421</td><td class="l">Cada dígito decimal se codifica con 4 bits. Las combinaciones 1010–1111 no se usan.</td><td class="l mono">157 → 0001 0101 0111</td></tr>
+<tr><td>Gray</td><td class="l">Dos valores consecutivos difieren en un solo bit (útil en encoders y en el orden de los K-maps).<br/>g<sub>n−1</sub> = b<sub>n−1</sub>, g<sub>i</sub> = b<sub>i+1</sub> ⊕ b<sub>i</sub></td><td class="l mono">1011₂ → 1110 Gray<br/>1110 Gray → 1011₂</td></tr>
+<tr><td>ASCII</td><td class="l">7 bits por carácter. Una mayúscula y su minúscula difieren solo en el bit 5 (0x20).</td><td class="l mono">'A' = 65 = 0x41 = 100 0001<br/>'a' = 0x61 · '0' = 0x30</td></tr>
+</table>
+<h3>1.4 Las siete compuertas lógicas</h3>
+<div class="grid3 gates">
+<figure><img alt="AND" src="../img/s1_and.svg"/><figcaption><b>AND</b> · Y = A·B · 74LS08</figcaption></figure>
+<figure><img alt="OR" src="../img/s1_or.svg"/><figcaption><b>OR</b> · Y = A+B · 74LS32</figcaption></figure>
+<figure><img alt="NOT" src="../img/s1_not.svg"/><figcaption><b>NOT</b> · Y = <span class="ov">A</span> · 74LS04</figcaption></figure>
+<figure><img alt="NAND" src="../img/s1_nand.svg"/><figcaption><b>NAND</b> · Y = <span class="ov">A·B</span> · 74LS00</figcaption></figure>
+<figure><img alt="NOR" src="../img/s1_nor.svg"/><figcaption><b>NOR</b> · Y = <span class="ov">A+B</span> · 74LS02</figcaption></figure>
+<figure><img alt="XOR" src="../img/s1_xor.svg"/><figcaption><b>XOR</b> · Y = A⊕B · 74LS86</figcaption></figure>
+<figure><img alt="XNOR" src="../img/s1_xnor.svg"/><figcaption><b>XNOR</b> · Y = <span class="ov">A⊕B</span> · 74LS266*</figcaption></figure>
+</div>
+<p style="font-size:13px;color:var(--muted)">* El 74LS266 tiene salidas de colector abierto: necesita una resistencia de <i>pull-up</i> en cada salida.</p>
+<div class="solved">
+<div class="ttl">Circuito resuelto · Tabla de verdad comprobada de las compuertas de dos entradas (APE 01)</div>
+<table>
+<tr><th>A</th><th>B</th><th>AND</th><th>OR</th><th>NAND</th><th>NOR</th><th>XOR</th><th>XNOR</th><th>NOT A</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+</table>
+<p><b>Lectura de la hoja de datos (familia 74LS):</b> encapsulado DIP-14, V<sub>CC</sub> = +5 V en el pin 14 y GND en el pin 7. El 74LS00, 08, 32 y 86 traen 4 compuertas de 2 entradas; el 74LS04 trae 6 inversores; el 74LS02 tiene el pinout invertido (salida en los pines 1, 4, 10 y 13). En Logisim cada compuerta se verificó con dos interruptores en las entradas y una sonda o LED en la salida, recorriendo las 4 combinaciones.</p>
+</div>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>

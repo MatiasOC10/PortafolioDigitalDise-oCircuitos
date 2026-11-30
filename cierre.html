@@ -1,0 +1,94 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Repaso y cierre · Diseño de Circuitos</title><meta name="description" content="Repaso y cierre del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="index.html">Inicio</a><a href="semanas/semana-01.html">Semanas</a><a href="cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="ejercicios">
+<span class="tag">Repaso</span>
+<h2>Ejercicios de repaso con solución</h2>
+<p class="lead">Ejercicios para preparar la evaluación sumativa. Cada solución está oculta: haz clic en el ejercicio para mostrarla.</p>
+<details><summary>1. Convierte 213₁₀ a binario, octal y hexadecimal. <span class="pill">S1</span></summary>
+<p>213 = 128 + 64 + 16 + 4 + 1 → <b>1101 0101₂</b> · octal: 011 010 101 → <b>325₈</b> · hex: 1101 0101 → <b>D5₁₆</b></p></details>
+<details><summary>2. Representa −100 en complemento a dos con 8 bits. <span class="pill">S1</span></summary>
+<p>+100 = 0110 0100 → invertido: 1001 1011 → +1 → <b>1001 1100</b></p></details>
+<details><summary>3. Convierte 0110₂ a código Gray. <span class="pill">S1</span></summary>
+<p>g₃ = 0, g₂ = 0⊕1 = 1, g₁ = 1⊕1 = 0, g₀ = 1⊕0 = 1 → <b>0101</b></p></details>
+<details><summary>4. Expresa F = <span class="ov">A</span>B + AC en forma canónica SdP y PdS. <span class="pill">S2</span></summary>
+<p><span class="ov">A</span>B cubre 010 y 011 (m2, m3). AC cubre 101 y 111 (m5, m7).</p>
+<p><b>F = Σm(2, 3, 5, 7) = ΠM(0, 1, 4, 6)</b></p></details>
+<details><summary>5. Simplifica <span class="ov">A + <span class="ov">B</span>C</span> con De Morgan. <span class="pill">S2</span></summary>
+<p><span class="ov">A</span> · <span class="ov"><span class="ov">B</span>C</span> = <span class="ov">A</span>(B + <span class="ov">C</span>) = <b><span class="ov">A</span>B + <span class="ov">A</span><span class="ov">C</span></b></p></details>
+<details><summary>6. Minimiza F(A,B,C,D) = Σm(0, 2, 5, 7, 8, 10, 13, 15). <span class="pill">S3</span></summary>
+<p>Las 4 esquinas (0, 2, 8, 10) dan <span class="ov">B</span><span class="ov">D</span>. El bloque central (5, 7, 13, 15) da BD.</p>
+<p><b>F = <span class="ov">B</span><span class="ov">D</span> + BD = <span class="ov">B ⊕ D</span></b> (A y C no influyen)</p></details>
+<details><summary>7. Implementa F = A + B usando solo NOR. <span class="pill">S3</span></summary>
+<p>A + B = <span class="ov"><span class="ov">A + B</span></span> = NOR( NOR(A, B), NOR(A, B) ) → 2 compuertas NOR</p></details>
+<details><summary>8. Suma 1011 + 0110 con un sumador de 4 bits. ¿Hay acarreo de salida? <span class="pill">S4</span></summary>
+<p>11 + 6 = 17 → <b>S = 0001 con C₄ = 1</b>. El resultado no cabe en 4 bits sin signo.</p></details>
+<details><summary>9. Implementa F(A,B,C) = Σm(0, 1, 3, 6) con un MUX 4:1 (A y B en selección). <span class="pill">S5</span></summary>
+<p>AB = 00: m0 = 1, m1 = 1 → I₀ = <b>1</b> · AB = 01: m2 = 0, m3 = 1 → I₁ = <b>C</b> · AB = 10: m4 = 0, m5 = 0 → I₂ = <b>0</b> · AB = 11: m6 = 1, m7 = 0 → I₃ = <b><span class="ov">C</span></b></p></details>
+<details><summary>10. ¿Cuántos decodificadores 2:4 hacen falta para un 4:16? <span class="pill">S5</span></summary>
+<p>5: un 2:4 para los dos bits altos, que habilita a uno de cuatro 2:4 conectados a los dos bits bajos.</p></details>
+</section><section class="week" id="dudas">
+<span class="tag">Autorregulación</span>
+<h2>Registro de dudas pendientes</h2>
+<table>
+<tr><th>#</th><th class="l">Duda</th><th class="l">Tema</th><th class="l">Qué haré para resolverla</th></tr>
+<tr><td>1</td><td class="l">Si una combinación marcada como X llega a ocurrir en el hardware real (por ejemplo, BCD 1100), ¿qué muestra el display? ¿Puede causar problemas?</td><td class="l">S3 / S5</td><td class="l">Probar en Logisim las entradas 10–15 en el 74LS48 y consultar en tutoría</td></tr>
+<tr><td>2</td><td class="l">¿Cómo funciona por dentro el acarreo anticipado del 74LS283 y cuánto más rápido es que el de cascada?</td><td class="l">S4</td><td class="l">Leer el apartado de circuitos aritméticos del texto base</td></tr>
+<tr><td>3</td><td class="l">¿Pueden aparecer pulsos falsos (<i>glitches</i>) en la salida cuando cambian dos entradas casi al mismo tiempo en un circuito minimizado?</td><td class="l">S3</td><td class="l">Consultar al docente sobre riesgos estáticos</td></tr>
+<tr><td>4</td><td class="l">¿Cuándo conviene usar PdS en lugar de SdP si ambas tienen un número de términos parecido?</td><td class="l">S2 / S3</td><td class="l">Resolver ambos casos de varios ejercicios y comparar el número de CI</td></tr>
+<tr><td>5</td><td class="l">¿Qué valor de resistencia de <i>pull-up</i> se usa con el 74LS266 (colector abierto)?</td><td class="l">S1</td><td class="l">Revisar la hoja de datos del fabricante</td></tr>
+</table>
+</section><section class="week" id="ia">
+<span class="tag">Transparencia</span>
+<h2>Declaración de uso de inteligencia artificial</h2>
+<p>Conforme a la política de uso declarado de IA de la asignatura:</p>
+<table>
+<tr><th class="l">Herramienta</th><td class="l">Claude (Anthropic)</td></tr>
+<tr><th class="l">Finalidad</th><td class="l">Apoyo para organizar y redactar el cuaderno, generar los esquemas y mapas de Karnaugh en SVG, y proponer ejercicios de repaso.</td></tr>
+<tr><th class="l">Procedimiento de verificación</th><td class="l">Cada expresión simplificada se comprobó por fuerza bruta contra su tabla de verdad con el script <span class="mono">scripts/generar_figuras.py</span>, que se incluye en el repositorio. Los circuitos se contrastaron con las simulaciones de las prácticas APE 01–05 en Logisim-evolution.</td></tr>
+</table>
+</section><section class="week" id="referencias">
+<span class="tag">Fuentes</span>
+<h2>Referencias</h2>
+<ol>
+<li>J. D. Carpinelli, <i>An Animated Introduction to Digital Logic Design</i>. New Jersey Institute of Technology, 2023. ISBN 978-1-970194-00-5.</li>
+<li>G. Bégin, <i>Circuits logiques combinatoires et séquentiels</i>, 2023.</li>
+<li>L. D. Sinche Cueva, <i>Sílabo de la asignatura Diseño de Circuitos</i>, Carrera de Computación, Universidad Nacional de Loja, período septiembre 2026 – marzo 2027.</li>
+<li>Guías de práctica APE N.º 01 a 05 y material de clase de la asignatura Diseño de Circuitos, UNL, 2026.</li>
+<li>Hojas de datos de la familia 74LS (74LS00, 02, 04, 08, 32, 86, 266, 283, 85, 151, 153, 138, 148, 47/48).</li>
+</ol>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>

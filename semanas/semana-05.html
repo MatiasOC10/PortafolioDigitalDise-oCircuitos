@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semana 5 · Diseño de Circuitos</title><meta name="description" content="Semana 5 del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="../index.html">Inicio</a><a href="semana-01.html">Semanas</a><a href="../cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="s5">
+<span class="tag">Semana 5</span>
+<h2>Selección y codificación de datos</h2>
+<p class="lead">Un sistema digital necesita encaminar datos entre varias fuentes y destinos (MUX/DEMUX) y convertir entre representaciones de la misma información (codificador/decodificador).</p>
+<h3>5.1 Resumen de bloques</h3>
+<table>
+<tr><th class="l">Bloque</th><th class="l">Qué hace</th><th class="l">Ecuación / característica</th><th>CI 74LS</th></tr>
+<tr><td class="l">MUX 2<sup>n</sup>:1</td><td class="l">Elige 1 de 2<sup>n</sup> entradas según n líneas de selección</td><td class="l">4:1 → Y = <span class="ov">S₁</span><span class="ov">S₀</span>I₀ + <span class="ov">S₁</span>S₀I₁ + S₁<span class="ov">S₀</span>I₂ + S₁S₀I₃</td><td>151 (8:1), 153 (2×4:1), 157 (4×2:1)</td></tr>
+<tr><td class="l">DEMUX 1:2<sup>n</sup></td><td class="l">Envía una entrada a 1 de 2<sup>n</sup> salidas (operación dual del MUX)</td><td class="l">Y<sub>i</sub> = D · m<sub>i</sub>(S)</td><td>155, 138</td></tr>
+<tr><td class="l">Decodificador n:2<sup>n</sup></td><td class="l">Activa la salida cuyo índice coincide con la entrada</td><td class="l">Cada salida es un <b>minitérmino</b></td><td>138 (3:8, salidas activas en bajo)</td></tr>
+<tr><td class="l">Codificador 2<sup>n</sup>:n</td><td class="l">Devuelve el código de la entrada activa</td><td class="l">Con prioridad: gana la de mayor índice</td><td>148 (8:3 con prioridad)</td></tr>
+<tr><td class="l">Decodificador BCD → 7 seg.</td><td class="l">Convierte un dígito BCD en los segmentos a–g</td><td class="l">10 combinaciones válidas, 6 indiferentes</td><td>48 (cátodo común), 47 (ánodo común)</td></tr>
+</table>
+<div class="box"><b>Expansión</b>Dos MUX 4:1 más un MUX 2:1 forman un MUX 8:1. Dos decodificadores 2:4 se combinan en uno 3:8 usando el bit más significativo en las entradas de habilitación.</div>
+<div class="solved">
+<div class="ttl">Circuito resuelto · F(A,B,C) = Σm(1, 2, 4, 7) con un MUX de 8 canales (APE 05)</div>
+<p>Las variables van a las líneas de selección (A = S₂, B = S₁, C = S₀). En cada entrada I<sub>i</sub> se pone el valor de F en la fila <i>i</i>. <b>No hace falta minimizar.</b></p>
+<div class="grid2">
+<figure>
+<svg font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" viewbox="0 0 330 300" xmlns="http://www.w3.org/2000/svg">
+<polygon fill="#e8f0fc" points="120,20 230,60 230,240 120,280" stroke="#1d2430" stroke-width="1.8"></polygon>
+<text font-weight="700" text-anchor="middle" x="175" y="155">MUX</text><text font-size="12" text-anchor="middle" x="175" y="173">8:1</text>
+<g stroke="#1d2430" stroke-width="1.5">
+<line x1="70" x2="120" y1="45" y2="45"></line><line x1="70" x2="120" y1="75" y2="75"></line><line x1="70" x2="120" y1="105" y2="105"></line><line x1="70" x2="120" y1="135" y2="135"></line>
+<line x1="70" x2="120" y1="165" y2="165"></line><line x1="70" x2="120" y1="195" y2="195"></line><line x1="70" x2="120" y1="225" y2="225"></line><line x1="70" x2="120" y1="255" y2="255"></line>
+<line x1="230" x2="290" y1="150" y2="150"></line>
+<line x1="155" x2="155" y1="268" y2="295"></line><line x1="175" x2="175" y1="261" y2="295"></line><line x1="195" x2="195" y1="254" y2="295"></line>
+</g>
+<g fill="#5b6575" font-size="12"><text x="124" y="49">I0</text><text x="124" y="79">I1</text><text x="124" y="109">I2</text><text x="124" y="139">I3</text><text x="124" y="169">I4</text><text x="124" y="199">I5</text><text x="124" y="229">I6</text><text x="124" y="259">I7</text></g>
+<g font-weight="700" text-anchor="end"><text x="64" y="50">0</text><text fill="#c0392b" x="64" y="80">1</text><text fill="#c0392b" x="64" y="110">1</text><text x="64" y="140">0</text>
+<text fill="#c0392b" x="64" y="170">1</text><text x="64" y="200">0</text><text x="64" y="230">0</text><text fill="#c0392b" x="64" y="260">1</text></g>
+<text font-weight="700" x="296" y="155">F</text>
+<g font-size="12" text-anchor="middle"><text x="148" y="292">A</text><text x="168" y="292">B</text><text x="188" y="292">C</text></g>
+</svg>
+<figcaption>Entradas fijadas a 0 o 1 según la tabla de verdad (74LS151)</figcaption>
+</figure>
+<div>
+<table>
+<tr><th>A</th><th>B</th><th>C</th><th>F</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr class="hl"><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr class="hl"><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+<tr class="hl"><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr class="hl"><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+</table>
+<p style="font-size:14px">Esta F es A ⊕ B ⊕ C (impar de unos). Su mapa de Karnaugh es un tablero de ajedrez sin grupos posibles, el peor caso para compuertas AND-OR y el mejor caso para usar un MUX.</p>
+</div>
+</div>
+<h4>Variante con MUX 4:1 (A y B en selección, C como dato)</h4>
+<table>
+<tr><th>A B</th><th>F con C = 0</th><th>F con C = 1</th><th>Entrada I<sub>i</sub></th></tr>
+<tr><td>00 → I₀</td><td>0</td><td>1</td><td><b>C</b></td></tr>
+<tr><td>01 → I₁</td><td>1</td><td>0</td><td><b><span class="ov">C</span></b></td></tr>
+<tr><td>10 → I₂</td><td>1</td><td>0</td><td><b><span class="ov">C</span></b></td></tr>
+<tr><td>11 → I₃</td><td>0</td><td>1</td><td><b>C</b></td></tr>
+</table>
+<table>
+<tr><th class="l">Solución</th><th class="l">Componentes</th><th class="l">Observación</th></tr>
+<tr><td class="l">Compuertas</td><td class="l">2 XOR (1×74LS86)</td><td class="l">Requiere reconocer el patrón XOR</td></tr>
+<tr><td class="l">MUX 8:1</td><td class="l">1×74LS151</td><td class="l">Directo desde la tabla, sin minimizar</td></tr>
+<tr><td class="l">MUX 4:1</td><td class="l">½×74LS153 + 1 inversor</td><td class="l">Usa un MUX más pequeño a cambio de un inversor</td></tr>
+</table>
+</div>
+<div class="solved">
+<div class="ttl">Circuito resuelto · Segmento <i>a</i> del decodificador BCD → 7 segmentos</div>
+<div class="grid2">
+<div>
+<figure>
+<svg font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" viewbox="0 0 330 200" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#e8f0fc" height="120" rx="8" stroke="#1d2430" stroke-width="1.6" width="110" x="10" y="40"></rect>
+<text font-weight="700" text-anchor="middle" x="65" y="95">74LS48</text><text font-size="11" text-anchor="middle" x="65" y="113">BCD → 7 seg</text>
+<g font-size="12"><text x="14" y="30">A B C D</text></g>
+<g stroke="#1d2430" stroke-width="1.3">
+<line x1="120" x2="180" y1="55" y2="55"></line><line x1="120" x2="180" y1="72" y2="72"></line><line x1="120" x2="180" y1="89" y2="89"></line>
+<line x1="120" x2="180" y1="106" y2="106"></line><line x1="120" x2="180" y1="123" y2="123"></line><line x1="120" x2="180" y1="140" y2="140"></line><line x1="120" x2="180" y1="157" y2="157"></line>
+</g>
+<g fill="#5b6575" font-size="11"><text x="126" y="52">a</text><text x="126" y="69">b</text><text x="126" y="86">c</text><text x="126" y="103">d</text><text x="126" y="120">e</text><text x="126" y="137">f</text><text x="126" y="154">g</text></g>
+<g fill="#c0392b" stroke="none">
+<rect height="12" rx="6" width="66" x="222" y="22"></rect>
+<rect height="62" rx="6" width="12" x="290" y="36"></rect><rect height="62" rx="6" width="12" x="290" y="108"></rect>
+<rect height="12" rx="6" width="66" x="222" y="172"></rect><rect height="62" rx="6" width="12" x="208" y="108"></rect>
+<rect height="62" rx="6" width="12" x="208" y="36"></rect><rect fill="#ead9d7" height="12" rx="6" width="66" x="222" y="97"></rect>
+</g>
+<g fill="#1d2430" font-size="12" font-weight="700"><text x="250" y="16">a</text><text x="308" y="70">b</text><text x="308" y="142">c</text><text x="250" y="198">d</text><text x="194" y="142">e</text><text x="194" y="70">f</text><text x="250" y="92">g</text></g>
+</svg>
+<figcaption>Dígito 0: segmentos a–f encendidos y g apagado</figcaption>
+</figure>
+<p>El segmento <b>a</b> se enciende en los dígitos 0, 2, 3, 5, 6, 7, 8 y 9, y se apaga en 1 y 4. Las combinaciones 10–15 no son BCD válidas y se tratan como X.</p>
+</div>
+<div>
+<figure><img alt="K-map segmento a" src="../img/s5_kmap_seg_a.svg"/></figure>
+<p style="font-size:14px">
+<span style="color:#c0392b;font-weight:700">A</span> (columnas 11–10, usando X) ·
+          <span style="color:#1f5fbf;font-weight:700">C</span> (filas 11–10) ·
+          <span style="color:#2e8b57;font-weight:700">BD</span> (centro) ·
+          <span style="color:#8e44ad;font-weight:700"><span class="ov">B</span><span class="ov">D</span></span> (las 4 esquinas)
+        </p>
+</div>
+</div>
+<p class="eq"><b>a = A + C + BD + <span class="ov">B</span><span class="ov">D</span></b>  =  A + C + <span class="ov">B ⊕ D</span></p>
+<p>Sin las condiciones indiferentes harían falta más términos. Las X permiten que A aparezca sola. Los otros seis segmentos se diseñan de la misma forma; el 74LS48 ya los trae resueltos en un solo integrado.</p>
+</div>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>

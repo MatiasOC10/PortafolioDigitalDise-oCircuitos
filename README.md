@@ -1,43 +1,59 @@
-# Cuaderno de Síntesis · Unidad 1 — Diseño de Circuitos
+# Portafolio digital · Diseño de Circuitos
 
-**Universidad Nacional de Loja** · Carrera de Computación · 2.º ciclo A · Grupo 8
-**Estudiante:** Matías Joel Ortega Correa · **Docente:** Ing. Luis Darío Sinche Cueva
+**Universidad Nacional de Loja** · Carrera de Computación · 2.º ciclo A · Grupo 8  
+**Estudiante:** Matías Joel Ortega Correa · **Docente:** Ing. Luis Darío Sinche Cueva  
 **Período:** septiembre 2026 – marzo 2027
 
-> Unidad 1 — *Análisis de lógica combinacional con diseño clásico* (semanas 1 a 6).
+Portafolio de la **Unidad 1 — Análisis de lógica combinacional con diseño clásico**, organizado en páginas independientes para que la navegación sea más clara desde GitHub y GitHub Pages.
 
-🔗 **Ver el cuaderno:** `https://matiasoc10.github.io/PortafolioDigitalDise-oCircuitos/`
+## 🌐 Ver el portafolio
 
-## Contenido
+[**Abrir el sitio publicado**](https://matiasoc10.github.io/PortafolioDigitalDise-oCircuitos/)
 
-| Semana | Tema | Circuito resuelto |
+## 📚 Contenido por semanas
+
+| Semana | Tema | Acceso |
 |---|---|---|
-| 1 | Sistemas numéricos, códigos (BCD, Gray, ASCII) y compuertas | Conversiones, complemento a 2, tabla de las 7 compuertas |
-| 2 | Álgebra de Boole y formas canónicas | Alarma de 3 sensores: canónica vs. simplificada |
-| 3 | Mapas de Karnaugh, condiciones indiferentes, universalidad NAND/NOR | Función de 4 variables con *don't cares* solo con NAND |
-| 4 | Semisumador, sumador completo, sumador paralelo, resta en C2, comparador | Sumador completo, sumador/restador de 4 bits |
-| 5 | MUX, DEMUX, codificador, decodificador, display de 7 segmentos | Función con MUX 8:1 y 4:1, segmento *a* del BCD→7 seg |
-| 6 | Consolidación | Procedimiento general, errores frecuentes, ejercicios de repaso |
+| 1 | Sistemas numéricos, códigos y compuertas lógicas | [Abrir semana 1](semanas/semana-01.html) |
+| 2 | Álgebra de Boole y formas canónicas | [Abrir semana 2](semanas/semana-02.html) |
+| 3 | Mapas de Karnaugh y universalidad NAND/NOR | [Abrir semana 3](semanas/semana-03.html) |
+| 4 | Bloques combinacionales aritméticos | [Abrir semana 4](semanas/semana-04.html) |
+| 5 | Selección y codificación de datos | [Abrir semana 5](semanas/semana-05.html) |
+| 6 | Consolidación de la unidad | [Abrir semana 6](semanas/semana-06.html) |
 
-Incluye también el **registro de dudas pendientes** y la **declaración de uso de IA**.
+También se incluye el [material de repaso y cierre](cierre.html), con ejercicios, registro de dudas, declaración de uso de IA y referencias.
 
-## Estructura del repositorio
+## 🗂️ Estructura
 
-```
-├── index.html                 # El cuaderno (página de GitHub Pages)
-├── img/                       # Esquemas y mapas de Karnaugh (SVG)
+```text
+.
+├── index.html
+├── cierre.html
+├── semanas/
+│   ├── semana-01.html
+│   ├── semana-02.html
+│   ├── semana-03.html
+│   ├── semana-04.html
+│   ├── semana-05.html
+│   └── semana-06.html
+├── img/
+│   └── esquemas SVG
 ├── scripts/
-│   └── generar_figuras.py     # Genera los SVG y verifica cada simplificación
-├── .nojekyll
+│   └── generar_figuras.py
 └── README.md
 ```
 
-## Verificación
+## 🧪 Verificación de figuras
 
-Cada expresión simplificada se comprueba por fuerza bruta contra su tabla de verdad:
+Las expresiones simplificadas se contrastan con sus tablas de verdad mediante el script del proyecto:
 
 ```bash
 pip install schemdraw pyparsing
 python scripts/generar_figuras.py
-# -> Todas las verificaciones pasaron.
 ```
+
+## 📝 Actualización sugerida
+
+**Commit:** `Semana 6 completada y diseño del portafolio mejorado`
+
+Este paquete contiene los cambios preparados localmente. Para que el commit aparezca en el historial de GitHub, hay que subir los archivos al repositorio y registrar ese mensaje al confirmar los cambios.

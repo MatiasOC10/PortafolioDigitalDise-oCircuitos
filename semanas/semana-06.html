@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semana 6 · Diseño de Circuitos</title><meta name="description" content="Semana 6 del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="../index.html">Inicio</a><a href="semana-01.html">Semanas</a><a href="../cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="s6">
+<span class="tag">Semana 6</span>
+<h2>Consolidación de la unidad</h2>
+<p class="lead">El repaso se centró en dos dificultades: pasar del requerimiento a la expresión mínima, y elegir entre compuertas y bloques funcionales.</p>
+<h3 id="procedimiento">6.1 Procedimiento general de diseño combinacional</h3>
+<ol class="steps">
+<li><b>Especificar:</b> identificar entradas, salidas y su significado (qué representa cada 1). Revisar que el enunciado no tenga ambigüedades.</li>
+<li><b>Tabular:</b> llenar la tabla de verdad con las 2<sup>n</sup> combinaciones y marcar con X las que no pueden ocurrir.</li>
+<li><b>Expresar:</b> escribir Σm o ΠM. Usar SdP si hay pocos unos y PdS si hay pocos ceros.</li>
+<li><b>Minimizar:</b> con un mapa de Karnaugh (hasta 4 variables) o con álgebra. Aprovechar las X.</li>
+<li><b>Elegir la implementación:</b> AND-OR, solo NAND o solo NOR, o un bloque (MUX o decodificador). El criterio explícito es el costo: número de compuertas, número de CI y niveles de retardo.</li>
+<li><b>Predecir y verificar:</b> antes de simular, anotar la salida esperada. Luego simular en Logisim todas las combinaciones y <b>explicar cualquier diferencia</b> en lugar de ocultarla.</li>
+</ol>
+<h3>6.2 ¿Compuertas o bloques funcionales?</h3>
+<table>
+<tr><th class="l">Situación</th><th class="l">Conviene</th></tr>
+<tr><td class="l">La función se simplifica mucho (grupos grandes en el K-map)</td><td class="l">Compuertas (pocas y rápidas)</td></tr>
+<tr><td class="l">La función no se simplifica (tablero de ajedrez, XOR)</td><td class="l">MUX, o compuertas XOR si se reconoce el patrón</td></tr>
+<tr><td class="l">Varias salidas sobre las mismas entradas</td><td class="l">Decodificador + compuertas OR (comparte los minitérminos)</td></tr>
+<tr><td class="l">Hay que cambiar la función a menudo</td><td class="l">MUX: solo se cambian los valores de las entradas de datos</td></tr>
+<tr><td class="l">Se requiere una sola familia de compuertas</td><td class="l">Conversión a NAND-NAND o NOR-NOR</td></tr>
+</table>
+<h3 id="errores">6.3 Errores frecuentes detectados en la unidad</h3>
+<table>
+<tr><th class="l">Error</th><th class="l">Cómo evitarlo</th></tr>
+<tr><td class="l">Ordenar el K-map en binario (00, 01, 10, 11) en vez de Gray</td><td class="l">Las etiquetas siempre van 00, 01, <b>11</b>, 10</td></tr>
+<tr><td class="l">Formar grupos de 3 o de 6 celdas</td><td class="l">Solo potencias de 2: 1, 2, 4, 8</td></tr>
+<tr><td class="l">Olvidar que los bordes y las esquinas son adyacentes</td><td class="l">Revisar siempre los bordes opuestos y las 4 esquinas</td></tr>
+<tr><td class="l">Usar las X como obligatorias</td><td class="l">Una X se usa solo si agranda un grupo</td></tr>
+<tr><td class="l">Negar al revés en los maxitérminos</td><td class="l">En M<sub>i</sub> se niega la variable que vale <b>1</b> en la fila</td></tr>
+<tr><td class="l">Aplicar De Morgan sin cambiar el operador</td><td class="l">«Se rompe la barra y se cambia el signo»</td></tr>
+<tr><td class="l">No descartar el acarreo final en una resta en C2</td><td class="l">En una resta en C2 el acarreo de salida se ignora</td></tr>
+<tr><td class="l">Confundir los pines del 74LS02 con los del 74LS00</td><td class="l">Consultar siempre la hoja de datos: el 02 tiene la salida primero</td></tr>
+<tr><td class="l">Dejar entradas sin conectar en la simulación (estado X/azul en Logisim)</td><td class="l">Toda entrada debe ir a una constante, un interruptor o una salida</td></tr>
+</table>
+<h3>6.4 Aporte al Proyecto Integrador de Saberes</h3>
+<p>En el primer avance del proyecto, el Grupo 8 presentó la especificación funcional del sistema, su tabla de verdad, su expresión mínima y su esquema combinacional simulado. Nuestro sistema trabaja sobre una <b>ALU</b>. Los bloques de esta unidad (sumador/restador por C2, comparador y selección con MUX de la operación) forman el núcleo combinacional sobre el que se añadirá la parte secuencial en la Unidad 2 y la descripción en VHDL en la Unidad 3.</p>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>

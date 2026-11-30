@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semana 4 · Diseño de Circuitos</title><meta name="description" content="Semana 4 del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="../index.html">Inicio</a><a href="semana-01.html">Semanas</a><a href="../cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="s4">
+<span class="tag">Semana 4</span>
+<h2>Bloques combinacionales aritméticos</h2>
+<p class="lead">Un circuito sin memoria puede sumar. El problema central de todo sumador es el acarreo. Estos bloques forman la base de la unidad aritmético-lógica (ALU) de un procesador.</p>
+<h3>4.1 Semisumador (half adder)</h3>
+<div class="grid2">
+<table>
+<tr><th>A</th><th>B</th><th>C (acarreo)</th><th>S (suma)</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+</table>
+<div>
+<p class="eq">S = A ⊕ B     C = A · B</p>
+<div class="grid2"><figure><img alt="HA suma" src="../img/s4_ha_suma.svg"/></figure><figure><img alt="HA acarreo" src="../img/s4_ha_acarreo.svg"/></figure></div>
+<p style="font-size:14px">No tiene entrada de acarreo, así que solo sirve para el bit menos significativo.</p>
+</div>
+</div>
+<div class="solved">
+<div class="ttl">Circuito resuelto · Sumador completo desde su tabla de verdad (APE 04)</div>
+<div class="grid2">
+<table>
+<tr><th>A</th><th>B</th><th>C<sub>in</sub></th><th>C<sub>out</sub></th><th>S</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+</table>
+<div>
+<p><b>Suma:</b> S = Σm(1,2,4,7). En el mapa forma un tablero de ajedrez y no admite agrupación, lo que delata una XOR:</p>
+<p class="eq">S = A ⊕ B ⊕ C<sub>in</sub></p>
+<p><b>Acarreo:</b> C<sub>out</sub> = Σm(3,5,6,7). Es la <b>misma función de mayoría</b> que la alarma de la semana 2:</p>
+<figure style="margin:6px 0"><img alt="K-map Cout" src="../img/s4_kmap_cout.svg" style="max-width:300px"/></figure>
+</div>
+</div>
+<p class="eq">C<sub>out</sub> = AB + AC<sub>in</sub> + BC<sub>in</sub>  =  AB + C<sub>in</sub>(A ⊕ B)</p>
+<p>Se prefiere la segunda forma porque reutiliza la XOR A ⊕ B que ya existe para la suma. Así, el sumador completo equivale a <b>dos semisumadores y una OR</b>.</p>
+<div class="grid2">
+<figure><img alt="FA suma" src="../img/s4_fa_suma.svg"/><figcaption>Salida S</figcaption></figure>
+<figure><img alt="FA acarreo" src="../img/s4_fa_acarreo.svg"/><figcaption>Salida C<sub>out</sub> (la XOR se comparte con S)</figcaption></figure>
+</div>
+</div>
+<h3>4.2 Sumador paralelo de 4 bits (acarreo en cascada)</h3>
+<figure>
+<svg font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" viewbox="0 0 780 215" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a2" markerheight="6" markerwidth="6" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#1d2430"></path></marker></defs>
+<g fill="#e8f0fc" stroke="#1d2430" stroke-width="1.6">
+<rect height="70" rx="8" width="120" x="80" y="70"></rect><rect height="70" rx="8" width="120" x="250" y="70"></rect>
+<rect height="70" rx="8" width="120" x="420" y="70"></rect><rect height="70" rx="8" width="120" x="590" y="70"></rect>
+</g>
+<g font-weight="700" text-anchor="middle"><text x="140" y="110">FA₃</text><text x="310" y="110">FA₂</text><text x="480" y="110">FA₁</text><text x="650" y="110">FA₀</text></g>
+<g marker-end="url(#a2)" stroke="#1d2430" stroke-width="1.5">
+<line x1="115" x2="115" y1="30" y2="68"></line><line x1="165" x2="165" y1="30" y2="68"></line>
+<line x1="285" x2="285" y1="30" y2="68"></line><line x1="335" x2="335" y1="30" y2="68"></line>
+<line x1="455" x2="455" y1="30" y2="68"></line><line x1="505" x2="505" y1="30" y2="68"></line>
+<line x1="625" x2="625" y1="30" y2="68"></line><line x1="675" x2="675" y1="30" y2="68"></line>
+<line x1="140" x2="140" y1="140" y2="175"></line><line x1="310" x2="310" y1="140" y2="175"></line>
+<line x1="480" x2="480" y1="140" y2="175"></line><line x1="650" x2="650" y1="140" y2="175"></line>
+<line x1="250" x2="202" y1="105" y2="105"></line><line x1="420" x2="372" y1="105" y2="105"></line>
+<line x1="590" x2="542" y1="105" y2="105"></line><line x1="760" x2="712" y1="105" y2="105"></line>
+<line x1="80" x2="32" y1="105" y2="105"></line>
+</g>
+<g text-anchor="middle">
+<text x="115" y="24">A₃</text><text x="165" y="24">B₃</text><text x="285" y="24">A₂</text><text x="335" y="24">B₂</text>
+<text x="455" y="24">A₁</text><text x="505" y="24">B₁</text><text x="625" y="24">A₀</text><text x="675" y="24">B₀</text>
+<text x="140" y="195">S₃</text><text x="310" y="195">S₂</text><text x="480" y="195">S₁</text><text x="650" y="195">S₀</text>
+<text font-size="12" x="226" y="98">C₃</text><text font-size="12" x="396" y="98">C₂</text><text font-size="12" x="566" y="98">C₁</text>
+<text font-size="12" x="740" y="98">C₀=0</text><text font-size="12" x="22" y="98">C₄</text>
+</g>
+</svg>
+<figcaption>El acarreo se propaga de derecha a izquierda: cada etapa espera a la anterior. Versión integrada: 74LS283, que usa acarreo anticipado.</figcaption>
+</figure>
+<div class="solved">
+<div class="ttl">Traza · 0110 (6) + 0111 (7)</div>
+<table>
+<tr><th>Bit</th><th>A<sub>i</sub></th><th>B<sub>i</sub></th><th>C<sub>i</sub> (entra)</th><th>S<sub>i</sub></th><th>C<sub>i+1</sub> (sale)</th></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>3</td><td>0</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+</table>
+<p>Resultado: C₄ = 0, S = <b>1101 = 13</b> <span class="chk">✓</span></p>
+<p><b>Estimación del retardo:</b> si cada compuerta tarda t<sub>p</sub>, la primera etapa produce su acarreo en 3 niveles (XOR → AND → OR) y cada etapa siguiente añade 2 niveles (AND → OR). Para 4 bits: 3 + 2·3 = <b>9 t<sub>p</sub></b>. Con un valor de referencia de t<sub>p</sub> ≈ 10 ns para 74LS, C₄ queda estable después de unos 90 ns. El retardo crece linealmente con el número de bits, y por eso existe el acarreo anticipado (<i>carry look-ahead</i>).</p>
+</div>
+<h3>4.3 Resta por complemento a dos: sumador/restador</h3>
+<p>Como A − B = A + <span class="ov">B</span> + 1, basta con una XOR por bit controlada por una señal M. Con M = 0 se tiene B ⊕ 0 = B y C₀ = 0, es decir, una <b>suma</b>. Con M = 1 se tiene B ⊕ 1 = <span class="ov">B</span> y C₀ = 1, es decir, una <b>resta</b>.</p>
+<figure>
+<svg font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" viewbox="0 0 800 250" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a3" markerheight="6" markerwidth="6" orient="auto" refx="9" refy="5" viewbox="0 0 10 10"><path d="M0,0 L10,5 L0,10 z" fill="#1d2430"></path></marker></defs>
+<g fill="none" stroke="#c0392b" stroke-width="1.6">
+<polyline points="785,48 165,48"></polyline>
+<line x1="157" x2="157" y1="48" y2="70"></line><line x1="327" x2="327" y1="48" y2="70"></line>
+<line x1="497" x2="497" y1="48" y2="70"></line><line x1="667" x2="667" y1="48" y2="70"></line>
+<polyline points="785,48 785,145 762,145"></polyline>
+</g>
+<g fill="#c0392b"><circle cx="157" cy="48" r="3.5"></circle><circle cx="327" cy="48" r="3.5"></circle><circle cx="497" cy="48" r="3.5"></circle><circle cx="667" cy="48" r="3.5"></circle></g>
+<g fill="#fdecea" stroke="#c0392b" stroke-width="1.5">
+<rect height="26" rx="5" width="32" x="150" y="70"></rect><rect height="26" rx="5" width="32" x="320" y="70"></rect>
+<rect height="26" rx="5" width="32" x="490" y="70"></rect><rect height="26" rx="5" width="32" x="660" y="70"></rect>
+</g>
+<g fill="#c0392b" font-weight="700" text-anchor="middle"><text x="166" y="88">⊕</text><text x="336" y="88">⊕</text><text x="506" y="88">⊕</text><text x="676" y="88">⊕</text></g>
+<g fill="#e8f0fc" stroke="#1d2430" stroke-width="1.6">
+<rect height="70" rx="8" width="120" x="80" y="110"></rect><rect height="70" rx="8" width="120" x="250" y="110"></rect>
+<rect height="70" rx="8" width="120" x="420" y="110"></rect><rect height="70" rx="8" width="120" x="590" y="110"></rect>
+</g>
+<g font-weight="700" text-anchor="middle"><text x="140" y="150">FA₃</text><text x="310" y="150">FA₂</text><text x="480" y="150">FA₁</text><text x="650" y="150">FA₀</text></g>
+<g marker-end="url(#a3)" stroke="#1d2430" stroke-width="1.5">
+<line x1="110" x2="110" y1="22" y2="108"></line><line x1="280" x2="280" y1="22" y2="108"></line>
+<line x1="450" x2="450" y1="22" y2="108"></line><line x1="620" x2="620" y1="22" y2="108"></line>
+<line x1="175" x2="175" y1="22" y2="68"></line><line x1="345" x2="345" y1="22" y2="68"></line>
+<line x1="515" x2="515" y1="22" y2="68"></line><line x1="685" x2="685" y1="22" y2="68"></line>
+<line x1="166" x2="166" y1="96" y2="108"></line><line x1="336" x2="336" y1="96" y2="108"></line>
+<line x1="506" x2="506" y1="96" y2="108"></line><line x1="676" x2="676" y1="96" y2="108"></line>
+<line x1="140" x2="140" y1="180" y2="212"></line><line x1="310" x2="310" y1="180" y2="212"></line>
+<line x1="480" x2="480" y1="180" y2="212"></line><line x1="650" x2="650" y1="180" y2="212"></line>
+<line x1="250" x2="202" y1="145" y2="145"></line><line x1="420" x2="372" y1="145" y2="145"></line>
+<line x1="590" x2="542" y1="145" y2="145"></line><line x1="762" x2="712" y1="145" y2="145"></line>
+<line x1="80" x2="32" y1="145" y2="145"></line>
+</g>
+<g text-anchor="middle">
+<text x="110" y="16">A₃</text><text x="175" y="16">B₃</text><text x="280" y="16">A₂</text><text x="345" y="16">B₂</text>
+<text x="450" y="16">A₁</text><text x="515" y="16">B₁</text><text x="620" y="16">A₀</text><text x="685" y="16">B₀</text>
+<text x="140" y="232">S₃</text><text x="310" y="232">S₂</text><text x="480" y="232">S₁</text><text x="650" y="232">S₀</text>
+<text font-size="12" x="22" y="138">C₄</text><text fill="#c0392b" font-size="12" x="745" y="138">C₀ = M</text>
+<text fill="#c0392b" font-size="13" font-weight="700" x="770" y="40">M</text>
+</g>
+</svg>
+<figcaption>Sumador/restador de 4 bits: M = 0 suma y M = 1 resta.</figcaption>
+</figure>
+<div class="solved">
+<div class="ttl">Traza · 0111 (7) − 0011 (3) con M = 1</div>
+<p>B ⊕ M = 1100, C₀ = 1 → 0111 + 1100 + 1 = <span class="mono">1 0100</span> → se descarta C₄ → <b>0100 = 4</b> <span class="chk">✓</span></p>
+</div>
+<h3>4.4 Comparador de magnitud</h3>
+<p>Para 1 bit: (A = B) = <span class="ov">A ⊕ B</span> (XNOR), (A &gt; B) = A<span class="ov">B</span>, (A &lt; B) = <span class="ov">A</span>B.</p>
+<p>Para 2 bits, con x<sub>i</sub> = <span class="ov">A<sub>i</sub> ⊕ B<sub>i</sub></span>:</p>
+<div class="grid2">
+<div>
+<p class="eq" style="font-size:16px">(A = B) = x₁ · x₀</p>
+<p class="eq" style="font-size:16px">(A &gt; B) = A₁<span class="ov">B₁</span> + x₁ A₀<span class="ov">B₀</span></p>
+<p class="eq" style="font-size:16px">(A &lt; B) = <span class="ov">A₁</span>B₁ + x₁ <span class="ov">A₀</span>B₀</p>
+<p style="font-size:14px">Se compara desde el bit más significativo y solo se mira el siguiente bit si los anteriores son iguales. Versión integrada: 74LS85 (4 bits, conectable en cascada).</p>
+</div>
+<figure><img alt="Comparador igualdad" src="../img/s4_comparador_igual.svg"/><figcaption>Salida A = B del comparador de 2 bits</figcaption></figure>
+</div>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>

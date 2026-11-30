@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semana 2 · Diseño de Circuitos</title><meta name="description" content="Semana 2 del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="../index.html">Inicio</a><a href="semana-01.html">Semanas</a><a href="../cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="s2">
+<span class="tag">Semana 2</span>
+<h2>Álgebra de Boole y formas canónicas</h2>
+<p class="lead">Un circuito y una expresión booleana son lo mismo escrito de dos maneras. Simplificar la expresión equivale a ahorrar compuertas.</p>
+<h3>2.1 Postulados y teoremas</h3>
+<table>
+<tr><th class="l">Ley</th><th>Forma OR</th><th>Forma AND (dual)</th></tr>
+<tr><td class="l">Identidad</td><td>A + 0 = A</td><td>A · 1 = A</td></tr>
+<tr><td class="l">Nulo / dominación</td><td>A + 1 = 1</td><td>A · 0 = 0</td></tr>
+<tr><td class="l">Idempotencia</td><td>A + A = A</td><td>A · A = A</td></tr>
+<tr><td class="l">Complemento</td><td>A + <span class="ov">A</span> = 1</td><td>A · <span class="ov">A</span> = 0</td></tr>
+<tr><td class="l">Involución</td><td colspan="2"><span class="ov"><span class="ov">A</span></span> = A</td></tr>
+<tr><td class="l">Conmutativa</td><td>A + B = B + A</td><td>AB = BA</td></tr>
+<tr><td class="l">Asociativa</td><td>A + (B + C) = (A + B) + C</td><td>A(BC) = (AB)C</td></tr>
+<tr><td class="l">Distributiva</td><td>A(B + C) = AB + AC</td><td>A + BC = (A + B)(A + C)</td></tr>
+<tr><td class="l">Absorción</td><td>A + AB = A</td><td>A(A + B) = A</td></tr>
+<tr><td class="l">Absorción del complemento</td><td>A + <span class="ov">A</span>B = A + B</td><td>A(<span class="ov">A</span> + B) = AB</td></tr>
+<tr><td class="l">Consenso</td><td>AB + <span class="ov">A</span>C + BC = AB + <span class="ov">A</span>C</td><td>—</td></tr>
+<tr class="hl"><td class="l"><b>De Morgan</b></td><td><span class="ov">A + B</span> = <span class="ov">A</span> · <span class="ov">B</span></td><td><span class="ov">A · B</span> = <span class="ov">A</span> + <span class="ov">B</span></td></tr>
+</table>
+<div class="box"><b>Regla práctica de De Morgan</b>«Se rompe la barra y se cambia el signo»: la barra larga se divide en barras individuales y el · pasa a + (o al revés).</div>
+<h3>2.2 Minitérminos, maxitérminos y formas canónicas</h3>
+<ul>
+<li><b>Minitérmino m<sub>i</sub>:</b> producto (AND) de todas las variables que vale 1 solo en la fila <i>i</i>. Una variable que vale 0 en esa fila va negada.</li>
+<li><b>Maxitérmino M<sub>i</sub>:</b> suma (OR) de todas las variables que vale 0 solo en la fila <i>i</i>. Una variable que vale 1 en esa fila va negada.</li>
+<li><b>Suma de productos (SdP) canónica:</b> F = Σm(filas donde F = 1).</li>
+<li><b>Producto de sumas (PdS) canónico:</b> F = ΠM(filas donde F = 0).</li>
+<li><b>¿Cuál conviene?</b> La que tenga menos términos: SdP si hay pocos unos, PdS si hay pocos ceros.</li>
+</ul>
+<div class="solved">
+<div class="ttl">Circuito resuelto · Sistema de alarma de tres sensores (APE 02)</div>
+<p><b>Requerimiento:</b> una bodega tiene tres sensores: A (puerta), B (ventana) y C (movimiento). Para evitar falsas alarmas, la sirena debe activarse solo cuando <b>al menos dos</b> sensores detectan intrusión.</p>
+<div class="grid2">
+<div>
+<h4>Paso 1 · Tabla de verdad</h4>
+<table>
+<tr><th>Fila</th><th>A</th><th>B</th><th>C</th><th>Alarma</th><th>Término</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>M₀</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>M₁</td></tr>
+<tr><td>2</td><td>0</td><td>1</td><td>0</td><td>0</td><td>M₂</td></tr>
+<tr class="hl"><td>3</td><td>0</td><td>1</td><td>1</td><td>1</td><td>m₃</td></tr>
+<tr><td>4</td><td>1</td><td>0</td><td>0</td><td>0</td><td>M₄</td></tr>
+<tr class="hl"><td>5</td><td>1</td><td>0</td><td>1</td><td>1</td><td>m₅</td></tr>
+<tr class="hl"><td>6</td><td>1</td><td>1</td><td>0</td><td>1</td><td>m₆</td></tr>
+<tr class="hl"><td>7</td><td>1</td><td>1</td><td>1</td><td>1</td><td>m₇</td></tr>
+</table>
+</div>
+<div>
+<h4>Paso 2 · Formas canónicas</h4>
+<p><b>SdP:</b> Alarma = Σm(3, 5, 6, 7)</p>
+<p class="eq"><span class="ov">A</span>BC + A<span class="ov">B</span>C + AB<span class="ov">C</span> + ABC</p>
+<p><b>PdS:</b> Alarma = ΠM(0, 1, 2, 4)</p>
+<p class="eq" style="font-size:16px">(A+B+C)(A+B+<span class="ov">C</span>)(A+<span class="ov">B</span>+C)(<span class="ov">A</span>+B+C)</p>
+<h4>Paso 3 · Simplificación algebraica</h4>
+<p>Por idempotencia, ABC = ABC + ABC + ABC. Se reparte una copia a cada término:</p>
+<ol class="steps" style="font-size:15px">
+<li>(<span class="ov">A</span>BC + ABC) + (A<span class="ov">B</span>C + ABC) + (AB<span class="ov">C</span> + ABC)</li>
+<li>BC(<span class="ov">A</span> + A) + AC(<span class="ov">B</span> + B) + AB(<span class="ov">C</span> + C)</li>
+<li>BC·1 + AC·1 + AB·1</li>
+</ol>
+<p class="eq"><b>Alarma = AB + AC + BC</b></p>
+</div>
+</div>
+<h4>Paso 4 · Esquemas</h4>
+<div class="grid2">
+<figure><img alt="Alarma forma canónica" src="../img/s2_alarma_canonica.svg" style="max-height:420px"/><figcaption>Forma canónica SdP: 3 NOT, 4 AND de 3 entradas y 1 OR de 4 entradas.</figcaption></figure>
+<figure><img alt="Alarma simplificada" src="../img/s2_alarma_simplificada.svg" style="max-height:260px"/><figcaption>Forma simplificada: 3 AND de 2 entradas y 1 OR de 3 entradas.</figcaption></figure>
+</div>
+<h4>Paso 5 · Recuento de compuertas y CI</h4>
+<table>
+<tr><th class="l">Versión</th><th>Compuertas</th><th class="l">Circuitos integrados</th><th>N.º de CI</th></tr>
+<tr><td class="l">Canónica</td><td>8</td><td class="l">74LS04 (3 NOT) + 2×74LS11 (4 AND-3) + 74LS32 (OR-4 en cascada: 3 OR-2)</td><td>4</td></tr>
+<tr class="hl"><td class="l">Simplificada</td><td>4</td><td class="l">74LS08 (3 AND-2) + 74LS32 (OR-3 en cascada: 2 OR-2)</td><td><b>2</b></td></tr>
+</table>
+<div class="box ok"><b>Verificación</b>Ambas versiones producen la misma columna de salida en las 8 combinaciones. Se comprobó por simulación y por fuerza bruta con <span class="mono">scripts/generar_figuras.py</span>. Ahorro: 50 % de compuertas y 2 CI menos.</div>
+</div>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>

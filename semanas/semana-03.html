@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Semana 3 · Diseño de Circuitos</title><meta name="description" content="Semana 3 del portafolio digital de Diseño de Circuitos, UNL."><style>
+:root{--ink:#17243b;--muted:#65738a;--line:#e4eaf3;--paper:#fff;--bg:#f4f7fc;--blue:#315bd6;--blue2:#6d8cff;--soft:#edf2ff;--shadow:0 18px 50px rgba(28,48,91,.08);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0%,#e7edff 0,transparent 28rem),var(--bg);color:var(--ink);font:16px/1.7 Inter,"Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topinner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:800;letter-spacing:-.03em;color:var(--ink)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}.navlinks a{font-size:13px;font-weight:700;padding:8px 12px;border-radius:999px;color:var(--muted)}.navlinks a:hover{background:var(--soft);text-decoration:none;color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:42px 24px 80px}
+.hero{position:relative;overflow:hidden;padding:54px clamp(24px,5vw,60px);border-radius:30px;background:linear-gradient(125deg,#172c63,#315bd6 62%,#7894ff);color:white;box-shadow:0 24px 60px rgba(39,76,177,.2)}
+.hero:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff33;border-radius:50%;right:-75px;top:-120px;box-shadow:0 0 0 35px #ffffff0d,0 0 0 75px #ffffff09}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#dce5ff}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-.05em;margin:14px 0}.hero p{max-width:700px;color:#e7edff;margin:12px 0}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.meta span{background:#ffffff1c;border:1px solid #ffffff30;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:650}
+.section-title{margin:44px 0 18px}.section-title h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-title p{color:var(--muted);margin:4px 0}
+.week-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.week-card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 5px 18px #1b315008;transition:.2s transform,.2s box-shadow;color:inherit}
+.week-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);text-decoration:none}
+.week-num{display:inline-flex;background:var(--soft);color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.week-card h3{font-size:19px;line-height:1.3;margin:15px 0 7px;color:var(--ink)}.week-card p{font-size:14px;color:var(--muted);margin:0}.card-link{display:block;margin-top:18px;font-size:13px;font-weight:800;color:var(--blue)}
+.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 5px 18px #1b315008}
+.cover,.week{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,42px);margin:0 0 24px;box-shadow:var(--shadow)}
+.tag{display:inline-block;font-size:11px;font-weight:850;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--soft);padding:6px 11px;border-radius:99px;margin-bottom:12px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;letter-spacing:-.035em;margin:0 0 8px}h3{font-size:20px;margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--line)}h4{font-size:16px;margin:20px 0 6px}
+p{margin:9px 0}.lead{color:var(--muted);font-size:15px}.ov{text-decoration:overline;text-decoration-thickness:1.5px}
+code,.mono{font-family:ui-monospace,monospace;font-size:.92em}.eq{font-family:Cambria,"Times New Roman",serif;font-size:19px;text-align:center;margin:14px 0;padding:13px;background:#f4f6fc;border:1px solid var(--line);border-radius:12px;overflow:auto}
+table{border-collapse:collapse;margin:14px 0;font-size:14px;width:auto;max-width:100%}th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}th{background:#f1f4fa;font-weight:750}td.l,th.l{text-align:left}tr.hl td{background:#fff6dc}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+figure{margin:16px 0;text-align:center}figure img,figure svg{max-width:100%;height:auto}figcaption{font-size:13px;color:var(--muted);margin-top:7px}
+.gates figure{background:#f7f9fd;border:1px solid var(--line);border-radius:14px;padding:12px}.gates img{height:52px}
+.box{border-left:4px solid var(--blue);background:var(--soft);padding:14px 17px;border-radius:0 12px 12px 0;margin:17px 0;font-size:15px}.box.warn{border-color:#d68910;background:#fff7e8}.box.ok{border-color:#2e9b68;background:#eaf8f1}.box b:first-child{display:block;margin-bottom:3px}
+.solved{border:1px solid #dce5fa;border-radius:16px;padding:18px 22px;margin:20px 0;background:#fbfcff}.solved>.ttl{font-weight:800;color:var(--blue);font-size:15px;margin-bottom:7px}
+ol.steps li{margin:7px 0}details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:#fbfcff}details summary{cursor:pointer;font-weight:700}details[open] summary{margin-bottom:8px}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#eef1f6;color:var(--muted);margin-left:6px}.chk{color:#25865b;font-weight:800}
+footer{color:var(--muted);font-size:13px;text-align:center;margin:35px 0 0}
+@media(max-width:850px){.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topinner{align-items:flex-start;flex-direction:column}.navlinks{gap:2px}main{padding:24px 15px 60px}}
+@media(max-width:580px){.week-grid,.grid2,.grid3{grid-template-columns:1fr}.hero{padding:34px 24px}.topinner{padding:10px 15px}table{display:block;overflow-x:auto;white-space:nowrap}}
+@media print{.topbar{display:none}body{background:white}main{padding:0}.week,.cover{box-shadow:none;break-inside:auto}}
+</style></head><body><div class="topbar"><div class="topinner"><a class="brand" href="../index.html" style="text-decoration:none">DISEÑO DE CIRCUITOS<small>Portafolio digital · UNL</small></a><div class="navlinks"><a href="../index.html">Inicio</a><a href="semana-01.html">Semanas</a><a href="../cierre.html">Repaso y cierre</a></div></div></div><main><section class="week" id="s3">
+<span class="tag">Semana 3</span>
+<h2>Mapas de Karnaugh y universalidad de NAND/NOR</h2>
+<p class="lead">El problema de la simplificación algebraica es que no indica cuándo se llegó a la expresión mínima. El mapa de Karnaugh ordena la tabla de verdad de forma que la simplificación se ve geométricamente.</p>
+<h3>3.1 Reglas del mapa de Karnaugh</h3>
+<ol class="steps">
+<li>Las filas y columnas van en <b>código Gray</b> (00, 01, 11, 10), de modo que las celdas vecinas difieren en una sola variable. Los bordes opuestos también son vecinos.</li>
+<li>Se agrupan los <b>unos</b> (para SdP) o los <b>ceros</b> (para PdS) en rectángulos de 1, 2, 4, 8… celdas (potencias de 2).</li>
+<li>Los grupos deben ser <b>lo más grandes posible</b> y hay que usar <b>la menor cantidad</b> de grupos que cubran todos los unos.</li>
+<li>De cada grupo se conservan solo las variables que <b>no cambian</b> dentro de él.</li>
+<li>Las <b>condiciones indiferentes (X)</b> se toman como 1 si ayudan a agrandar un grupo; si no ayudan, se dejan fuera.</li>
+</ol>
+<div class="solved">
+<div class="ttl">Ejemplo resuelto · Tres variables, contraste con el método algebraico</div>
+<div class="grid2">
+<figure><img alt="K-map de 3 variables" src="../img/s3_kmap3.svg"/><figcaption>F(A,B,C) = Σm(0,2,4,5,6)</figcaption></figure>
+<div>
+<p><span style="color:#1f5fbf;font-weight:700">Grupo azul</span> (fila C = 0, 4 celdas): <span class="ov">C</span></p>
+<p><span style="color:#c0392b;font-weight:700">Grupo rojo</span> (columna AB = 10): A<span class="ov">B</span></p>
+<p class="eq"><b>F = <span class="ov">C</span> + A<span class="ov">B</span></b></p>
+<p><b>Por álgebra:</b> <span class="ov">C</span>(<span class="ov">A</span><span class="ov">B</span> + <span class="ov">A</span>B + A<span class="ov">B</span> + AB) + A<span class="ov">B</span>C = <span class="ov">C</span> + A<span class="ov">B</span>C = <span class="ov">C</span> + A<span class="ov">B</span>. Para llegar al mismo resultado hay que darse cuenta de que se puede aplicar la absorción del complemento; el mapa lo muestra directamente.</p>
+</div>
+</div>
+</div>
+<h3>3.2 Universalidad de NAND y NOR</h3>
+<p>Cualquier función se puede construir solo con NAND o solo con NOR, porque con cada una se obtienen NOT, AND y OR:</p>
+<table>
+<tr><th>Función</th><th>Solo NAND</th><th>Solo NOR</th></tr>
+<tr><td>NOT A</td><td>NAND(A, A)</td><td>NOR(A, A)</td></tr>
+<tr><td>A · B</td><td>NAND(NAND(A,B), NAND(A,B))</td><td>NOR(<span class="ov">A</span>, <span class="ov">B</span>)</td></tr>
+<tr><td>A + B</td><td>NAND(<span class="ov">A</span>, <span class="ov">B</span>)</td><td>NOR(NOR(A,B), NOR(A,B))</td></tr>
+</table>
+<div class="box"><b>Conversión rápida</b>Un circuito AND-OR de dos niveles (SdP) pasa a NAND-NAND cambiando todas las compuertas por NAND. Un circuito OR-AND (PdS) pasa a NOR-NOR. Esto se justifica aplicando De Morgan dos veces.</div>
+<div class="solved">
+<div class="ttl">Circuito resuelto · Cuatro variables con condiciones indiferentes, implementado solo con NAND (APE 03)</div>
+<p><b>Función:</b> F(A,B,C,D) = Σm(1, 3, 7, 11, 15) + d(0, 2, 5)</p>
+<div class="grid2">
+<figure><img alt="K-map de 4 variables" src="../img/s3_kmap4.svg"/><figcaption>Rojo: fila CD = 11 → CD · Azul: columna AB = 00 → <span class="ov">A</span><span class="ov">B</span> (usa d0 y d2)</figcaption></figure>
+<div>
+<p><span style="color:#c0392b;font-weight:700">Grupo rojo</span> (m3, m7, m11, m15): A y B cambian; C = 1 y D = 1 → <b>CD</b></p>
+<p><span style="color:#1f5fbf;font-weight:700">Grupo azul</span> (d0, m1, d2, m3): C y D cambian; A = 0 y B = 0 → <b><span class="ov">A</span><span class="ov">B</span></b></p>
+<p>La indiferente d5 no ayuda a formar un grupo más grande, así que se toma como 0.</p>
+<p class="eq"><b>F = <span class="ov">A</span><span class="ov">B</span> + CD</b></p>
+<p style="font-size:14px">En PdS el resultado mínimo es (<span class="ov">A</span>+C)(<span class="ov">A</span>+D)(<span class="ov">B</span>+C)(<span class="ov">B</span>+D), con 4 términos en vez de 2, así que conviene la SdP.</p>
+</div>
+</div>
+<h4>Paso a NAND-NAND</h4>
+<p class="eq">F = <span class="ov"><span class="ov">(<span class="ov">A</span><span class="ov">B</span>)</span> · <span class="ov">(CD)</span></span> = NAND( NAND(<span class="ov">A</span>, <span class="ov">B</span>), NAND(C, D) )</p>
+<div class="grid2">
+<figure><img alt="AND-OR" src="../img/s3_and_or.svg"/><figcaption>Versión AND-OR: 2 NOT + 2 AND + 1 OR → 74LS04 + 74LS08 + 74LS32 = 3 CI</figcaption></figure>
+<figure><img alt="Solo NAND" src="../img/s3_solo_nand.svg"/><figcaption>Versión solo NAND: 5 NAND (los inversores son NAND con las entradas unidas) → 2×74LS00 = 2 CI</figcaption></figure>
+</div>
+<table>
+<tr><th class="l">Versión</th><th>Compuertas</th><th>N.º de CI</th></tr>
+<tr><td class="l">Canónica sin minimizar (5 minitérminos)</td><td>4 NOT + 5 AND-4 + 1 OR-5</td><td>≥ 6</td></tr>
+<tr><td class="l">Mínima AND-OR</td><td>5</td><td>3</td></tr>
+<tr class="hl"><td class="l">Mínima solo NAND</td><td>5</td><td><b>2</b> (3 compuertas libres)</td></tr>
+</table>
+<div class="box ok"><b>Verificación</b>La versión solo NAND coincide con la AND-OR en las 16 combinaciones, y la expresión mínima respeta todos los 1 y 0 especificados. Las X pueden salir con cualquier valor.</div>
+</div>
+</section><footer>Cuaderno de Síntesis · Unidad 1 · Universidad Nacional de Loja · Matías Joel Ortega Correa</footer></main></body></html>
