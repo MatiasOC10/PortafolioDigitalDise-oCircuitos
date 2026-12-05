@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 248" width="594" height="248" font-family="Helvetica, Arial, sans-serif">
+<rect x="406" y="22" width="56" height="218" fill="#c0392b" fill-opacity="0.10"/>
+<text x="434.0" y="244" font-size="11" text-anchor="middle" fill="#c0392b">prohibido</text>
+<line x1="70" y1="22" x2="70" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="126" y1="22" x2="126" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="182" y1="22" x2="182" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="238" y1="22" x2="238" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="294" y1="22" x2="294" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="350" y1="22" x2="350" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="406" y1="22" x2="406" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="462" y1="22" x2="462" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="518" y1="22" x2="518" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="574" y1="22" x2="574" y2="234" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<text x="98.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t0</text>
+<text x="154.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t1</text>
+<text x="210.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t2</text>
+<text x="266.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t3</text>
+<text x="322.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t4</text>
+<text x="378.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t5</text>
+<text x="434.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t6</text>
+<text x="490.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t7</text>
+<text x="546.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t8</text>
+<text x="58" y="54" font-size="15" font-weight="bold" text-anchor="end" text-decoration="overline">S</text>
+<polyline points="70,36 126,36 126,62 126,62 182,62 182,36 182,36 238,36 238,36 294,36 294,36 350,36 350,62 350,62 406,62 406,62 462,62 462,36 462,36 518,36 518,36 574,36" fill="none" stroke="#1f5fbf" stroke-width="2.4"/>
+<text x="58" y="106" font-size="15" font-weight="bold" text-anchor="end" text-decoration="overline">R</text>
+<polyline points="70,88 126,88 126,88 182,88 182,88 238,88 238,114 238,114 294,114 294,88 294,88 350,88 350,88 406,88 406,114 406,114 462,114 462,114 518,114 518,88 518,88 574,88" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<text x="58" y="158" font-size="15" font-weight="bold" text-anchor="end">Q</text>
+<polyline points="70,166 126,166 126,140 126,140 182,140 182,140 238,140 238,166 238,166 294,166 294,166 350,166 350,140 350,140 406,140 406,140 462,140 462,166 462,166 518,166 518,166 574,166" fill="none" stroke="#1d2430" stroke-width="2.4"/>
+<text x="58" y="210" font-size="15" font-weight="bold" text-anchor="end" text-decoration="overline">Q</text>
+<polyline points="70,192 126,192 126,218 126,218 182,218 182,218 238,218 238,192 238,192 294,192 294,192 350,192 350,218 350,218 406,218 406,192 406,192 462,192 462,192 518,192 518,192 574,192" fill="none" stroke="#2e8b57" stroke-width="2.4"/>
+</svg>

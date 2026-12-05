@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 196" width="730" height="196" font-family="Helvetica, Arial, sans-serif">
+<line x1="70" y1="22" x2="70" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="110" y1="22" x2="110" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="150" y1="22" x2="150" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="190" y1="22" x2="190" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="230" y1="22" x2="230" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="270" y1="22" x2="270" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="310" y1="22" x2="310" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="350" y1="22" x2="350" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="390" y1="22" x2="390" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="430" y1="22" x2="430" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="470" y1="22" x2="470" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="510" y1="22" x2="510" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="550" y1="22" x2="550" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="590" y1="22" x2="590" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="630" y1="22" x2="630" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="670" y1="22" x2="670" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="710" y1="22" x2="710" y2="182" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<text x="90.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t0</text>
+<text x="130.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t1</text>
+<text x="170.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t2</text>
+<text x="210.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t3</text>
+<text x="250.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t4</text>
+<text x="290.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t5</text>
+<text x="330.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t6</text>
+<text x="370.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t7</text>
+<text x="410.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t8</text>
+<text x="450.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t9</text>
+<text x="490.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t10</text>
+<text x="530.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t11</text>
+<text x="570.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t12</text>
+<text x="610.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t13</text>
+<text x="650.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t14</text>
+<text x="690.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575">t15</text>
+<text x="58" y="54" font-size="15" font-weight="bold" text-anchor="end">EN</text>
+<polyline points="70,62 110,62 110,62 150,62 150,36 150,36 190,36 190,36 230,36 230,62 230,62 270,62 270,62 310,62 310,36 310,36 350,36 350,36 390,36 390,62 390,62 430,62 430,62 470,62 470,36 470,36 510,36 510,36 550,36 550,62 550,62 590,62 590,62 630,62 630,36 630,36 670,36 670,36 710,36" fill="none" stroke="#1f5fbf" stroke-width="2.4"/>
+<text x="58" y="106" font-size="15" font-weight="bold" text-anchor="end">D</text>
+<polyline points="70,114 110,114 110,88 110,88 150,88 150,88 190,88 190,114 190,114 230,114 230,114 270,114 270,88 270,88 310,88 310,88 350,88 350,88 390,88 390,88 430,88 430,114 430,114 470,114 470,114 510,114 510,88 510,88 550,88 550,114 550,114 590,114 590,88 590,88 630,88 630,114 630,114 670,114 670,114 710,114" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+<text x="58" y="158" font-size="15" font-weight="bold" text-anchor="end">Q</text>
+<polyline points="70,166 110,166 110,166 150,166 150,140 150,140 190,140 190,166 190,166 230,166 230,166 270,166 270,166 310,166 310,140 310,140 350,140 350,140 390,140 390,140 430,140 430,140 470,140 470,166 470,166 510,166 510,140 510,140 550,140 550,140 590,140 590,140 630,140 630,166 630,166 670,166 670,166 710,166" fill="none" stroke="#1d2430" stroke-width="2.4"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 706 144" width="706" height="144" font-family="Helvetica, Arial, sans-serif">
+<line x1="110" y1="22" x2="110" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="146" y1="22" x2="146" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="182" y1="22" x2="182" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="218" y1="22" x2="218" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="254" y1="22" x2="254" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="290" y1="22" x2="290" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="326" y1="22" x2="326" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="362" y1="22" x2="362" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="398" y1="22" x2="398" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="434" y1="22" x2="434" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="470" y1="22" x2="470" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="506" y1="22" x2="506" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="542" y1="22" x2="542" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="578" y1="22" x2="578" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="614" y1="22" x2="614" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="650" y1="22" x2="650" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<line x1="686" y1="22" x2="686" y2="130" stroke="#d9dee7" stroke-dasharray="3,3"/>
+<text x="128.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="164.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="200.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="236.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="272.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="308.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="344.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="380.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="416.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="452.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="488.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="524.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="560.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="596.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="632.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="668.0" y="15" font-size="11" text-anchor="middle" fill="#5b6575"></text>
+<text x="98" y="54" font-size="15" font-weight="bold" text-anchor="end">CLK 50 %</text>
+<polyline points="110,36 146,36 146,36 182,36 182,62 182,62 218,62 218,62 254,62 254,36 254,36 290,36 290,36 326,36 326,62 326,62 362,62 362,62 398,62 398,36 398,36 434,36 434,36 470,36 470,62 470,62 506,62 506,62 542,62 542,36 542,36 578,36 578,36 614,36 614,62 614,62 650,62 650,62 686,62" fill="none" stroke="#1f5fbf" stroke-width="2.4"/>
+<text x="98" y="106" font-size="15" font-weight="bold" text-anchor="end">CLK 25 %</text>
+<polyline points="110,88 146,88 146,114 146,114 182,114 182,114 218,114 218,114 254,114 254,88 254,88 290,88 290,114 290,114 326,114 326,114 362,114 362,114 398,114 398,88 398,88 434,88 434,114 434,114 470,114 470,114 506,114 506,114 542,114 542,88 542,88 578,88 578,114 578,114 614,114 614,114 650,114 650,114 686,114" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+</svg>
